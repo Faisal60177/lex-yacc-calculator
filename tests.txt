@@ -1,0 +1,464 @@
+3+4*2
+(2+3)*4
+-5+2
+10-3-2
+100/4/5
+7/2
+1/3
+2/3
+0.1+0.2
+10 % 3
+-7 % 3
+7.5 % 2
+2 * -3
+5 - -3
+--4
++5
+   4  +   5   
+((((1+2)))) * 3
+2^10
+2^3^2
+-2^2
+(-2)^2
+2^-2
+2**3
+2^0.5
+0^0
+5!
+0!
+3!+2
+2^3!
+-3!
+(2+3)!
+1.5e3 + .5
+1e-3
+.5*4
+3. + 1
+pi
+e
+pi*2^2
+2*pi*5
+2pi
+3(4+5)
+(1+2)(3+4)
+2sin(pi/2)
+2e
+x = 3
+2x
+x(x+1)
+3<5
+5<3
+2==2
+2!=2
+5>=5
+4<=3
+1+1==2
+7>3
+sin(pi/2)
+sin(pi)
+cos(pi)
+cos(0)
+tan(pi/4)
+asin(1)
+acos(1)
+atan(1)
+atan2(1,1)
+sec(0)
+csc(pi/2)
+cot(pi/4)
+sin(cos(0))
+sinh(1)
+cosh(1)
+tanh(1)
+asinh(1)
+acosh(2)
+atanh(0.5)
+sqrt(16)
+sqrt(2)
+cbrt(27)
+cbrt(-8)
+exp(0)
+exp(1)
+pow(2,10)
+pow(2,3)^2
+root(27,3)
+root(-8,3)
+hypot(3,4)
+ln(e)
+log(1000)
+log(0.001)
+log2(8)
+logb(81,3)
+abs(-7.25)
+floor(-2.5)
+ceil(2.1)
+round(2.5)
+round(-2.5)
+trunc(-2.7)
+sign(-9)
+sign(0)
+fact(5)
+gamma(5)
+gamma(0.5)
+mod(10,3)
+max(3,9)
+min(3,9)
+ncr(5,2)
+ncr(10,0)
+ncr(52,5)
+npr(5,2)
+gcd(12,18)
+lcm(4,6)
+todeg(pi)
+torad(180)
+sqrt(abs(-16))
+max(min(5,2),sqrt(9))
+deg
+sin(30)
+cos(60)
+tan(45)
+sin(90)
+cos(90)
+asin(0.5)
+acos(0.5)
+atan(1)
+atan2(1,1)
+sec(60)
+rad
+a = 10
+b = a*2
+a+b
+a = a+1
+ans
+ans*2
+5+5
+ans+1
+mc
+mplus 5
+mplus 3
+mminus 2
+mr
+mr*2
+5+5
+mplus
+mc
+mr
+2mr
+sqrt(-4)
+sqrt(-2)
+3+4i
+i
+-i
+2i
+i^2
+2i^2
+(1+2i)*(3-1i)
+(1+2i)/(3-4i)
+(2+3i)^2
+1/i
+(1+i)+(1-i)
+(3+4i)-(3+4i)
+abs(3+4i)
+arg(1+i)
+re(3+4i)
+im(3+4i)
+conj(3+4i)
+exp(i*pi)
+e^(i*pi/2)
+e^(i*pi)
+sin(1+i)
+cos(i)
+tan(1+i)
+sinh(1+2i)
+exp(1+i)
+ln(-1)
+log(-1)
+ln(1+i)
+asin(2)
+acos(2)
+acosh(0.5)
+atanh(2)
+asin(-2)
+sqrt(i)
+sqrt(3+4i)
+i^i
+(-8)^(1/3)
+root(-4,2)
+(1+i)^3
+z = 3+4i
+z*conj(z)
+abs(z)
+sqrt(z)
+2z
+floor(1+i)
+fact(i)
+(1+i) < 2
+A = [1,2;3,4]
+det(A)
+inv(A)
+A*A
+A^2
+A^3
+A^-1
+A^0
+A+A
+A-A
+2*A
+A*2
+A/2
+-A
+2[1,2;3,4]
+transpose(A)
+trace(A)
+rank(A)
+det(A)*det(inv(A))
+A(1,2)
+A(2,1)
+A(2,2)
+rows(A)
+cols(A)
+identity(3)
+rank([1,2;2,4])
+det([1,2;2,4])
+det([2])
+B = [5;6]
+linsolve(A,B)
+A*B
+v = [1,2,3]
+v(2)
+dot(v,[4,5,6])
+cross([1,0,0],[0,1,0])
+norm([3,4])
+norm(v)
+cross(v,[4,5,6])
+C = [2,1,0;1,3,1;0,1,4]
+det(C)
+inv(C)
+C*C
+eig(C)
+eig([2,0;0,3])
+eig([2,1;1,2])
+eig([0,-1;1,0])
+eig([4,1;2,3])
+M2 = [1,2;3,4] + [1,0;0,1]
+[1,2;3,4]*[5,6;7,8]
+[1+i, 2; 3, 4i]
+[1,2;3]
+A+[1,2]
+A*[1,2,3]
+A+1
+det(5)
+A(3,3)
+2^A
+1/A
+inv([1,2;2,4])
+det([1,2,3])
+A^0.5
+sin(A)
+A(0,1)
+[1,2
+identity(0)
+cross([1,2],[3,4])
+dot([1,2],[1,2,3])
+A%2
+quad(1,-5,6)
+quad(1,0,-4)
+quad(2,-4,2)
+quad(1,2,5)
+quad(1,0,1)
+quad(1,-3,-4)
+cubic(1,-6,11,-6)
+cubic(2,-4,-22,24)
+cubic(1,0,0,-1)
+roots(1,0,-1)
+roots(1,-10,35,-50,24)
+roots(1,0,0,0,-1)
+roots(1,2,5)
+quad(0,1,1)
+cubic(0,1,2,3)
+solve(x^2-2,x,1)
+solve(x^2-2,x,-1)
+solve(cos(x)-x,x,1)
+solve(x^3-8,x,1)
+solve(ln(x)-1,x,1)
+solve(2^x-8,x,1)
+solve(x^2-5x+6,x,0)
+solve(x^2-5x+6,x,10)
+solve(sin(x),x,3)
+solve(x-5,x,0)
+solve(x^2+1,x,1)
+deriv(x^2,x,3)
+deriv(sin(x),x,0)
+deriv(x^3,x,2)
+deriv(ln(x),x,1)
+deriv(exp(x),x,0)
+deriv(x^2,x,0)
+deriv(sqrt(x),x,4)
+deriv(1/x,x,2)
+deriv(cos(x),x,pi/2)
+deriv(x^4,x,1)
+deriv(5,x,1)
+integral(x^2,x,0,1)
+integral(sin(x),x,0,pi)
+integral(exp(x),x,0,1)
+integral(1/x,x,1,e)
+integral(x,x,0,4)
+integral(cos(x),x,0,pi/2)
+integral(x^2,x,1,1)
+integral(x,x,4,0)
+integral(x^3-2x,x,0,2)
+integral(sqrt(x),x,0,4)
+integral(1/(1+x^2),x,0,1)
+integral(e^(-x^2),x,-3,3)
+integral(1/x,x,0,1)
+sigma(k,k,1,100)
+sigma(k^2,k,1,10)
+prod(k,k,1,5)
+sigma(1/k!,k,0,20)
+sigma(0.5^k,k,0,50)
+sigma(k,k,5,1)
+prod(k,k,1,0)
+sigma(i^k,k,0,3)
+sigma(k,k,1.5,3)
+deriv(x^2,3,3)
+if(1<2,10,20)
+if(0,1,2)
+if(3>5,1,if(2>1,7,8))
+f(x) = x^2+1
+f(3)
+g(x,y) = x*y
+g(3,4)
+f(g(1,2))
+h(x) = f(x)+1
+h(2)
+fact2(n) = if(n<=1,1,n*fact2(n-1))
+fact2(10)
+fib(n) = if(n<2,n,fib(n-1)+fib(n-2))
+fib(15)
+f(x) = x+100
+f(1)
+f(x) = x^2+1
+x = 10
+p(x) = x*2
+p(3)
+x
+sq(t) = t^2
+sq(2+3)
+sq(i)
+deriv(f(x),x,2)
+integral(f(x),x,0,3)
+det2(M) = det(M)
+det2([1,2;3,4])
+area(r) = pi*r^2
+area(2)
+f(1,2)
+g(1)
+nofunc(1)
+loop(n) = loop(n+1)
+loop(1)
+f(x,x) = x
+f(2) = 5
+sin(x) = 3
+mean(1,2,3,4)
+median(5,1,3)
+median(1,2,3,4)
+sum(1,2,3)
+sumsq(1,2,3)
+count(4,5,6)
+var(2,4,4,4,5,5,7,9)
+varp(2,4,4,4,5,5,7,9)
+stdev(2,4,4,4,5,5,7,9)
+stdevp(2,4,4,4,5,5,7,9)
+max(1,9,3)
+min(4,2,8,6)
+mean([1,2;3,4])
+sum(A)
+max(v)
+count(v,v)
+linreg([1,2,3,4],[2,4,6,8])
+linreg([1,2,3],[2,3,5])
+linreg([1,2,3,4,5],[2.2,4.1,6.2,7.9,10.1])
+normpdf(0)
+normcdf(0)
+normcdf(1.96)
+normcdf(110,100,10)
+normpdf(1,0,2)
+stdev(5)
+mean(1+i)
+linreg([1,2],[1,2,3])
+normcdf(1,0,-1)
+mean()
+hex(255)
+hex(-255)
+bin(10)
+oct(64)
+bin(0)
+hex(0)
+0xFF
+0b1010
+0o17
+0xff + 0b1
+0XAB
+and(12,10)
+or(12,10)
+xor(12,10)
+not(5)
+shl(1,10)
+shr(1024,3)
+and(0xF0,0x3C)
+hex(1.5)
+and(1.5,2)
+shl(1,100)
+hex(i)
+frac(0.75)
+frac(0.5)
+frac(-0.125)
+frac(3)
+frac(0.333333333333)
+frac(1.25)
+dms(12.5)
+dms(1.75)
+dms(-0.5)
+fromdms(12,30,0)
+fromdms(1,30,36)
+10/0
+10%0
+mod(10,0)
+0^-1
+3+*2
+3+
+(3+4
+3+4)
+()
+3 4
+sin()
+2 = 3
+pi = 3
+ans = 5
+sin(1,2)
+pow(2)
+ln(0)
+tan(pi/2)
+sec(pi/2)
+csc(0)
+cot(0)
+atanh(1)
+fact(-1)
+3.5!
+171!
+gamma(0)
+ncr(3,5)
+gcd(1.5,2)
+root(5,0)
+logb(8,1)
+1e308*10
+2^10000
+foo+1
+3 $ 4
+3 @ 4
+3;4
+clear
+a
+f(3)
+vars
+5+5
